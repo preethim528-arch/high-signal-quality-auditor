@@ -1,0 +1,6 @@
+{
+  "name": "High-Signal Quality Auditor (HSQA)",
+  "description": "YouTube Global Vendor Operations AI QA Intelligence Engine for Stratified Sampling, Label Competition Detection, Human Inter-rater Agreement (HIA), and Active Learning Retraining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
